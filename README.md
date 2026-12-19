@@ -128,10 +128,9 @@ Evaluates laboratory operational efficiency, turnaround time, SLA performance, a
 
 - The laboratory recorded **1,040 delayed orders**.
 - Average expected TAT was **7.29 hours**, compared with **7.68 hours** actual TAT.
-- Home Sample Collection recorded **318 delayed orders** compared with **156 on-time orders**.
-- Walk-in services recorded **1,804 on-time orders** and **722 delayed orders**.
-- CBC (Complete Blood Count) was the most requested test, with **699 orders**.
-- Patient satisfaction was higher for on-time orders (**4.8**) than delayed orders (**2.9**).
+- CBC (Complete Blood Count) was the most requested test, with **699 orders**, and was also the second cheapest test.
+- Home sample collection was associated with more frequent delays, with **318 delayed orders** compared to **156 on-time orders**, while walk-in services recorded **1,804 on-time orders** and **722 delayed orders**.
+- Delays were associated with lower patient satisfaction, with an average rating of **4.8** for on-time orders compared to **2.9** for delayed orders.
 
 ## Recommendations
 
